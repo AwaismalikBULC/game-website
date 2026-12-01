@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rung King — Call the Rung. Claim the Throne.</title>
+  <meta name="description" content="Rung King is the classic South Asian 4-player trump card game. Play 2v2 online multiplayer or offline against smart AI.">
+  <meta name="theme-color" content="#050b1f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23081330'/%3E%3Cpath d='M12 46l-4-24 14 10 10-16 10 16 14-10-4 24z' fill='%23f7b500'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Rung King home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><path d="M10 48l-4-26 15 11 11-17 11 17 15-11-4 26z" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-text"><b>Rung King</b><small>by Cofcode</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#how">How to Play</a>
+      <a href="#inside">Features</a>
+      <a href="#coins">Coins &amp; Stakes</a>
+    </nav>
+    <a class="btn btn-gold btn-sm magnetic" href="#download">Install Free</a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="floaters" aria-hidden="true" data-floaters></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="pill reveal"><span class="pill-dot"></span>Classic South Asian court piece</span>
+          <h1 class="hero-title">
+            <span class="line"><span data-split>Call the Rung.</span></span>
+            <span class="line gold-text"><span data-split>Claim the Throne.</span></span>
+          </h1>
+          <p class="lead reveal" style="--d:.5s">Play authentic 4-player Rung in teams of two. Challenge real players in live online multiplayer or sharpen your trump strategy offline against smart AI.</p>
+          <div class="cta-row reveal" style="--d:.65s">
+            <a class="btn btn-gold btn-lg magnetic" href="#download">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+              Download on Google Play
+            </a>
+            <a class="btn btn-ghost btn-lg magnetic" href="#how">Learn How to Play</a>
+          </div>
+          <dl class="hero-stats reveal" style="--d:.8s">
+            <div><dt><span class="count" data-to="4">0</span></dt><dd>Players per table</dd></div>
+            <div><dt>2v2</dt><dd>Team partner play</dd></div>
+            <div><dt><span class="count" data-to="7">0</span></dt><dd>Tricks to win round</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.3s">
+          <div class="tilt" data-tilt>
+            <div class="table-card">
+              <div class="table-bg"></div>
+              <div class="seat seat-top"><span class="avatar a2">O</span><em>Omer_Star</em></div>
+              <div class="seat seat-left"><span class="avatar a1">A</span><em>Ali_Baba</em></div>
+              <div class="seat seat-right"><span class="avatar a3">D</span><em>Desi_Legend</em></div>
+              <div class="seat seat-me"><span class="avatar a4 ring">G</span><em>You</em></div>
+              <div class="score"><b class="sa">0</b><b class="sb">0</b></div>
+              <div class="pot"><span class="coin-sm"></span><b>2000</b></div>
+              <div class="rung-flag">RUNG <span class="suit-live" data-suit-cycle>♠</span></div>
+              <div class="center-trick" data-trick></div>
+              <div class="hand" data-hand></div>
+            </div>
+            <div class="live-bar"><span><i class="live-dot"></i>Live Table</span><b>2,000 COINS</b></div>
+            <div class="glow-under"></div>
+          </div>
+          <div class="orbit-coin c1" data-depth="40"></div>
+          <div class="orbit-coin c2" data-depth="-30"></div>
+          <div class="crown-3d" data-depth="60" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#e29a00"/></linearGradient></defs><path d="M8 50l-4-28 16 12 12-18 12 18 16-12-4 28z" fill="url(#cg)"/><circle cx="32" cy="14" r="3.2" fill="#fff3b8"/><circle cx="8" cy="20" r="2.6" fill="#fff3b8"/><circle cx="56" cy="20" r="2.6" fill="#fff3b8"/></svg>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#how" aria-label="Scroll to How to Play"><span></span></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>♠ CALL THE RUNG</span><span>♥ PARTNER UP</span><span>♦ WIN 7 TRICKS</span><span>♣ TAKE THE POT</span>
+        <span>♠ CALL THE RUNG</span><span>♥ PARTNER UP</span><span>♦ WIN 7 TRICKS</span><span>♣ TAKE THE POT</span>
+        <span>♠ CALL THE RUNG</span><span>♥ PARTNER UP</span><span>♦ WIN 7 TRICKS</span><span>♣ TAKE THE POT</span>
+      </div>
+    </div>
+
+    <!-- HOW TO PLAY -->
+    <section class="section" id="how">
+      <div class="bg-suits" aria-hidden="true"><i>♠</i><i>♥</i><i>♦</i><i>♣</i></div>
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow reveal">How to play</span>
+          <h2 class="h2"><span data-split>Simple to Learn. Built for Strategy.</span></h2>
+          <p class="lead reveal">Every round is a battle of partnership, memory, and timing. Coordinate from tricks alone—you never see your partner's cards.</p>
+        </header>
+
+        <div class="steps">
+          <article class="flip reveal" tabindex="0" style="--d:.05s">
+            <div class="flip-inner">
+              <div class="flip-face front">
+                <span class="step-no">01</span>
+                <div class="icon-wrap"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 12C19 16.6 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+                <h3>Partner Up (2v2)</h3>
+                <p>You and the player across from you form a team. Feed your partner when they are winning a trick—never steal their lead.</p>
+                <span class="hint">Hover to flip ↻</span>
+              </div>
+              <div class="flip-face back">
+                <h4>Team signals</h4>
+                <ul><li>Partners sit opposite</li><li>Tricks count for the team</li><li>Win together, lose together</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip reveal" tabindex="0" style="--d:.18s">
+            <div class="flip-inner">
+              <div class="flip-face front">
+                <span class="step-no">02</span>
+                <div class="icon-wrap"><svg viewBox="0 0 24 24" width="30" height="30"><rect x="5" y="3" width="14" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 8l2.6 3.6L12 16l-2.6-4.4z" fill="currentColor"/></svg></div>
+                <h3>Call the Rung</h3>
+                <p>The Rung Caller picks the trump suit from their opening hand. Trump cards beat any non-trump suit when you cannot follow.</p>
+                <span class="hint">Hover to flip ↻</span>
+              </div>
+              <div class="flip-face back">
+                <h4>Pick your trump</h4>
+                <div class="suit-pick" data-suit-pick>
+                  <button type="button" aria-label="Spades">♠</button>
+                  <button type="button" aria-label="Hearts" class="red">♥</button>
+                  <button type="button" aria-label="Diamonds" class="red">♦</button>
+                  <button type="button" aria-label="Clubs">♣</button>
+                </div>
+                <small>Trump: <b data-suit-name>Spades</b></small>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip reveal" tabindex="0" style="--d:.31s">
+            <div class="flip-inner">
+              <div class="flip-face front">
+                <span class="step-no">03</span>
+                <div class="icon-wrap"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 4h8v5a4 4 0 0 1-8 0zM12 13v4M8 20h8M5 5H3v2a3 3 0 0 0 3 3M19 5h2v2a3 3 0 0 1-3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <h3>Win 7 Tricks First</h3>
+                <p>Capture tricks (Sars) together as a duo. The first team to reach 7 tricks wins the round and takes the entire coin pot.</p>
+                <span class="hint">Hover to flip ↻</span>
+              </div>
+              <div class="flip-face back">
+                <h4>Trick tracker</h4>
+                <div class="trick-dots" data-dots></div>
+                <small><b data-dots-count>0</b> / 7 tricks</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSIDE THE GAME -->
+    <section class="section section-alt" id="inside">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow reveal">Inside the game</span>
+          <h2 class="h2"><span data-split>Built for Fast Tables and Real Competition</span></h2>
+          <p class="lead reveal">Explore the live match table, built-in partner guide, and player statistics straight from Rung King.</p>
+        </header>
+
+        <div class="tabs reveal" role="tablist" aria-label="Game views" data-tabs>
+          <span class="tab-pill"></span>
+          <button role="tab" aria-selected="true" data-tab="table">
+            <svg viewBox="0 0 24 24" width="16" height="16"><circle cx="9" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 15c3 0 6 1.4 6 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Table</button>
+          <button role="tab" aria-selected="false" data-tab="rules">
+            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Rules</button>
+          <button role="tab" aria-selected="false" data-tab="stats">
+            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 20V10M12 20V4M19 20v-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Stats</button>
+        </div>
+
+        <div class="panel-wrap reveal" style="--d:.1s">
+          <div class="panel is-active" data-panel="table">
+            <div class="mini-table" data-tilt data-tilt-max="6">
+              <div class="table-bg"></div>
+              <div class="seat seat-top"><span class="avatar a2">O</span><em>Omer_Star</em></div>
+              <div class="seat seat-left"><span class="avatar a1">A</span><em>Ali_Baba</em></div>
+              <div class="seat seat-right"><span class="avatar a3">D</span><em>Desi_Legend</em></div>
+              <div class="hand hand-mini" data-hand-mini></div>
+            </div>
+            <div class="panel-copy">
+              <h3>Online Multiplayer &amp; Smart AI</h3>
+              <p>Jump into real-time matches with players online, or practice offline against intelligent AI opponents whenever you want a quick round.</p>
+              <ul class="feat">
+                <li><span class="ic">⚡</span>Fluid card animations and responsive turn timers</li>
+                <li><span class="ic">👁</span>Clear Team A vs Team B trick counters at a glance</li>
+                <li><span class="ic">📶</span>Offline AI mode ready anytime without a connection</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="panel" data-panel="rules">
+            <div class="rules-list">
+              <div class="rule"><b>1</b><div><h4>Deal &amp; Rung</h4><p>Each player gets cards in batches. The Rung Caller names the trump suit.</p></div></div>
+              <div class="rule"><b>2</b><div><h4>Follow Suit</h4><p>You must play the led suit if you can. Otherwise, play any card—trump wins.</p></div></div>
+              <div class="rule"><b>3</b><div><h4>Take the Trick</h4><p>Highest trump wins, or the highest card of the led suit if no trump is played.</p></div></div>
+              <div class="rule"><b>4</b><div><h4>First to 7</h4><p>The team that reaches 7 tricks wins the round and the entire coin pot.</p></div></div>
+            </div>
+            <div class="panel-copy">
+              <h3>Partner Guide, Built In</h3>
+              <p>Not sure about a rule? Open the guide mid-match without leaving the table. Perfect for new players learning Rung.</p>
+              <div class="rank-strip" data-rank-strip></div>
+            </div>
+          </div>
+
+          <div class="panel" data-panel="stats">
+            <div class="stats-board">
+              <div class="bar-row"><span>Win rate</span><div class="bar"><i data-w="68"></i></div><b class="count" data-to="68" data-suffix="%">0</b></div>
+              <div class="bar-row"><span>Rung calls won</span><div class="bar"><i data-w="74"></i></div><b class="count" data-to="74" data-suffix="%">0</b></div>
+              <div class="bar-row"><span>Partner assists</span><div class="bar"><i data-w="52"></i></div><b class="count" data-to="52" data-suffix="%">0</b></div>
+              <div class="bar-row"><span>Streak</span><div class="bar"><i data-w="40"></i></div><b class="count" data-to="8" data-suffix=" wins">0</b></div>
+            </div>
+            <div class="panel-copy">
+              <h3>Track Every Round</h3>
+              <p>See your win rate, best streaks, and how often your Rung calls pay off. Climb the ranks and prove who rules the table.</p>
+              <div class="badge-row"><span class="badge">🏆 Top 100</span><span class="badge">🔥 8-Win Streak</span><span class="badge">♠ Rung Master</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COINS & STAKES -->
+    <section class="section" id="coins">
+      <div class="aurora aurora-b" aria-hidden="true"><i></i><i></i></div>
+      <div class="container coins-grid">
+        <div class="coins-copy">
+          <span class="eyebrow reveal">Coins &amp; daily rewards</span>
+          <h2 class="h2"><span data-split>Stake Coins. Take the Whole Pot.</span></h2>
+          <p class="lead reveal">Choose your coin stake before every match. Lose and you pay up—win 7 tricks and walk away with the entire table's stack.</p>
+
+          <div class="stakes reveal" role="radiogroup" aria-label="Choose stake" data-stakes>
+            <button role="radio" aria-checked="false" data-stake="500">500</button>
+            <button role="radio" aria-checked="false" data-stake="1000">1,000</button>
+            <button role="radio" aria-checked="true" data-stake="2000">2,000</button>
+            <button role="radio" aria-checked="false" data-stake="5000">5,000</button>
+          </div>
+          <div class="pot-readout reveal">
+            <small>Winning pot (4 players)</small>
+            <strong><span data-pot>8,000</span><em>coins</em></strong>
+          </div>
+          <a class="btn btn-gold btn-lg magnetic reveal" id="download" href="https://play.google.com/store" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Install Rung King Free
+          </a>
+        </div>
+
+        <div class="coins-stage reveal" style="--d:.2s">
+          <div class="pot-glow"></div>
+          <div class="coin-stack" data-stack aria-hidden="true"></div>
+          <div class="sparkles" data-sparkles aria-hidden="true"></div>
+          <div class="daily">
+            <span class="daily-ic">🎁</span>
+            <div><b>Daily reward</b><small>Come back every day for free coins</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final">
+      <div class="container final-inner reveal">
+        <div class="final-cards" aria-hidden="true">
+          <div class="mini-card" style="--r:-14deg;--x:-30px"><b>A</b><i>♠</i></div>
+          <div class="mini-card red" style="--r:0deg;--x:0"><b>K</b><i>♥</i></div>
+          <div class="mini-card" style="--r:14deg;--x:30px"><b>Q</b><i>♣</i></div>
+        </div>
+        <h2 class="h2">Your throne is waiting.</h2>
+        <p class="lead">Free on Android. Deal in, call the Rung, and show the table who is king.</p>
+        <a class="btn btn-gold btn-lg magnetic" href="https://play.google.com/store" target="_blank" rel="noopener">Get it on Google Play</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><b>Rung King by Cofcode</b><small>Available on Android via Google Play · Everyone</small></div>
+      <nav aria-label="Footer"><a href="#how">How to Play</a><a href="#inside">Features</a><a class="gold" href="#download">Google Play Store</a></nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
